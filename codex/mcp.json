@@ -3,7 +3,19 @@
   "mcpServers": {
     "readme": {
       "type": "streamable-http",
-      "url": "https://docs.readme.com/mcp"
+      "url": "https://docs.readme.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://dash.readme.com/oidc/auth",
+            "tokenUrl": "https://dash.readme.com/oidc/token",
+            "registrationUrl": "https://dash.readme.com/oidc/reg",
+            "resource": "https://docs.readme.com/mcp",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
     }
   }
 }
