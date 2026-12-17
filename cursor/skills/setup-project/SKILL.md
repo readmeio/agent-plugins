@@ -55,7 +55,7 @@ Does the user have an existing color system/style guide? May include but not be 
   - Backgrount (if not given don't specify)
   - Sidebar Border (if not given don't specify)
   - Borders color (if not given don't specify)
-  - BreadCrumts (use brand color if not specified)
+  - BreadCrumbs (use brand color if not specified)
   - Tint (accent color)
   - Ask AI (if not given don't specify)
   However, to keep it simple it is usually good to just get the primary/accent colors.
